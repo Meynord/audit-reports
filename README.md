@@ -8,9 +8,9 @@ The website is the source of truth. Each project has one current report here. It
 | --- | --- |
 | [Projects](projects/README.md) | 16 |
 | [Trading platforms](trading-platforms/README.md) | 1 |
-| [Launchpads](launchpads/README.md) | 2 |
+| [Launchpads](launchpads/README.md) | 1 |
 
-19 published reports · 30 December 2026. The three earlier publications retain their original version labels.
+18 published reports · 30 December 2026. The two earlier publications retain their original version labels.
 
 [Scoring rules](https://github.com/Meynord/security-standards/blob/main/MSR-1.2.md) · [External standards](https://github.com/Meynord/audit-methodology/blob/main/outside-standards.md)
 
