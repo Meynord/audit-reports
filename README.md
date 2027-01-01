@@ -16,7 +16,7 @@ The website is the source of truth. Each project has one current report here. It
 
 ## Reading a report
 
-Match the project, network and contract to the report. Read the date of the evidence and the limitations before the score. A provisional score has no grade and is not ranked. Not Rated means that main evidence is missing or that the method cannot give a score yet; it is neither a pass nor a fail. OWASP SCSVS and EEA EthTrust are references a report is compared with. They are not a certification.
+Match the project, network and contract to the report. Read the date of the evidence and the limitations before the score. A score that leaves areas out says how many it rests on. Not Rated means that main evidence is missing or that the method cannot give a score yet; it is neither a pass nor a fail. OWASP SCSVS and EEA EthTrust are references a report is compared with. They are not a certification.
 
 ## Checking a PDF
 
