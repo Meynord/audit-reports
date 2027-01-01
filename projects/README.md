@@ -11,6 +11,7 @@ Assessments of one project and its main token.
 | Defi App | Project Assessment | Base | 1.0 | 71.4 | BBB | 2027-01-01 | [Report](https://www.meynord.com/reports/defi-app/myn-2026-7b218d) · [PDF](https://www.meynord.com/reports/defi-app/myn-2026-7b218d.pdf) |
 | Delta | Project Assessment | Robinhood Chain | 1.0 | 74.8 (3 of 6 areas) | BBB | 2026-12-30 | [Report](https://www.meynord.com/reports/delta/myn-2026-051310) · [PDF](https://www.meynord.com/reports/delta/myn-2026-051310.pdf) |
 | HeyResearch | Project Full Security Audit | Robinhood Chain | 1.0 | 92.4 | AA | 2026-12-29 | [Report](https://www.meynord.com/reports/heyresearch-2/myn-2026-5260ed) · [PDF](https://www.meynord.com/reports/heyresearch-2/myn-2026-5260ed.pdf) |
+| HoodLock | Project Full Security Audit | Robinhood Chain | 1.0 | 87.7 | AA | 2027-01-01 | [Report](https://www.meynord.com/reports/hoodlock/myn-2027-60c6b4) · [PDF](https://www.meynord.com/reports/hoodlock/myn-2027-60c6b4.pdf) |
 | IBEX | Project Assessment | Robinhood Chain | 1.0 | 72 (3 of 6 areas) | BBB | 2026-12-29 | [Report](https://www.meynord.com/reports/ibex-2/myn-2026-b31efd) · [PDF](https://www.meynord.com/reports/ibex-2/myn-2026-b31efd.pdf) |
 | KLED AI | Project Assessment | Solana | 1.0 | Not Rated | – | 2026-12-29 | [Report](https://www.meynord.com/reports/kled-ai/myn-2026-b5f6d8) · [PDF](https://www.meynord.com/reports/kled-ai/myn-2026-b5f6d8.pdf) |
 | Kudo | Project Assessment | Robinhood Chain | 1.0 | 84 | A | 2026-12-29 | [Report](https://www.meynord.com/reports/kudo/myn-2026-c8e43e) · [PDF](https://www.meynord.com/reports/kudo/myn-2026-c8e43e.pdf) |
@@ -43,6 +44,7 @@ A matching SHA-256 shows that your file is the published one.
 | Defi App | `MYN-2026-7B218D` | `be31bc8f415803d66797217029e23ce17ce487ed9a89dd4da2287339f5095867` |
 | Delta | `MYN-2026-051310` | `0baa02651b7fd5239315f1151247f4b6387ca16324f6e1fa334fb1642f3e3af4` |
 | HeyResearch | `MYN-2026-5260ED` | `999178725c25d12bf75d8c083eaa9ea98dd85a3751a7dcf4ad7adda26d422820` |
+| HoodLock | `MYN-2027-60C6B4` | `22ed61d2e31b522a3217f20fc0972cd29294a6425c11d1df545a8cdc3658d0a6` |
 | IBEX | `MYN-2026-B31EFD` | `ea47e2023343e07e4867ebd3ac967a592c42856289c1de957262b5ddc34517ce` |
 | KLED AI | `MYN-2026-B5F6D8` | `a49c792b3ff111865d1f92a5cca9315875ea7ee1de2088196907622085c2e8f1` |
 | Kudo | `MYN-2026-C8E43E` | `2483f57a4aafbb0895fbedd80469c37d3c0289b9d739b888ced2ce1f5be3bbce` |
